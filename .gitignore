@@ -1,0 +1,4 @@
+out/
+inventory-data.dat
+invoices/
+*.class
