@@ -1,70 +1,71 @@
 # Inventory & Billing Management System
 
-A beginner-friendly Java desktop project built with **Java Swing**, OOP, collections, and file handling. It requires no external libraries or database installation.
+A Java-based desktop application developed to manage inventory, maintain product details, and generate customer bills efficiently.
 
-## Features
-- Dashboard with product count, stock units, completed sales, and revenue
-- Add, update, delete, view, and search products
-- Billing cart with quantity and stock validation
-- Automatic stock reduction after checkout
-- Invoice generation as a text file
-- Sales history and invoice viewing
-- Local persistence using Java object serialization (`inventory-data.dat`)
+## Project Overview
 
-## Requirements
-- JDK 8 or later (JDK 17 recommended)
-- Windows, macOS, or Linux
+The Inventory & Billing Management System helps users manage products, monitor stock availability, process customer purchases, and maintain sales records through a simple graphical interface.
 
-## Run on Windows
-1. Extract the ZIP.
-2. Open the extracted project folder in VS Code or File Explorer.
-3. Double-click `run.bat`, or open a terminal in the project folder.
-4. Run:
-   ```bash
-   javac -encoding UTF-8 -d out src/InventoryBillingApp.java
-   java -cp out InventoryBillingApp
-   ```
+## Technologies Used
 
-## Run on macOS / Linux
-```bash
-mkdir -p out
-javac -encoding UTF-8 -d out src/InventoryBillingApp.java
-java -cp out InventoryBillingApp
-```
+- Java
+- Java Swing
+- Object-Oriented Programming (OOP)
+- ArrayList and Collections
+- File Handling
+- Object Serialization
 
-## How to test
-1. Go to **Products** and add a product, for example:
-   - ID: P101
-   - Name: Notebook
-   - Category: Stationery
-   - Price: 55
-   - Stock: 20
-2. Add another product.
-3. Open **Billing**, select a product, choose a quantity, and click **Add to Cart**.
-4. Click **Complete Sale & Save Invoice**.
-5. Check that stock decreases, the dashboard updates, and an invoice appears in the `invoices` folder.
-6. Close and reopen the application to confirm that records remain saved.
+## Key Features
 
-## Project structure
+- Dashboard displaying inventory and sales information.
+- Add, update, delete, and search products.
+- Manage product stock and prices.
+- Generate customer bills automatically.
+- Shopping cart with quantity validation.
+- Automatically update stock after sales.
+- Maintain sales history.
+- Save inventory data locally.
+
+## Project Structure
+
 ```text
-InventoryBillingManagementSystem/
+Inventory-Billing-Management-System/
 ├── src/
 │   └── InventoryBillingApp.java
-├── run.bat
 ├── README.md
-└── .gitignore
+├── .gitignore
+├── inventory-data.dat
+└── run.bat
 ```
 
-## Concepts demonstrated
-- Classes and objects
-- Encapsulation through model classes
-- ArrayList and iteration
-- Exception handling and input validation
-- Java Swing components and event handling
-- File input/output and object serialization
-- Basic business logic and transaction processing
+## Requirements
 
-## Notes
-- Data is stored locally in `inventory-data.dat` in the folder from which the app is launched.
-- Generated invoices are stored in the `invoices` folder.
-- This is a local demonstration/portfolio application, not a production accounting system. It does not include login, tax rules, or multi-user synchronization.
+- Java JDK 8 or later.
+- Windows operating system (for run.bat).
+
+## How to Run
+
+1. Download or clone the repository.
+2. Open the project folder in VS Code.
+3. Double-click `run.bat`.
+4. The application will launch.
+
+## Testing
+
+The application was tested by adding products, updating stock, processing customer purchases, and generating multiple bills successfully.
+
+## Learning Outcomes
+
+- Practical implementation of Java programming.
+- Understanding of OOP concepts.
+- Working with Java Swing GUI.
+- File handling and data persistence.
+- Developing a real-world inventory management application.
+
+## Author
+
+**P Gagan Chowdary**
+
+## License
+
+This project is developed for educational and portfolio purposes.
